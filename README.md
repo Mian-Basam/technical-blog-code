@@ -24,6 +24,7 @@ Complete, runnable projects for the articles on **[mian-basam.github.io](https:/
 | [docker-compose-demo](docker-compose-demo) | [Docker Compose Explained With Practical Examples](https://mian-basam.github.io/blog/docker-compose-explained-with-practical-examples/) | Docker Compose · FastAPI · PostgreSQL · Redis |
 | [crewai-research-writer](crewai-research-writer) | [Building an AI Application Using CrewAI](https://mian-basam.github.io/blog/building-an-ai-application-using-crewai/) | CrewAI · OpenAI · Serper |
 | [fastapi-books-api](fastapi-books-api) | [REST API Development With FastAPI](https://mian-basam.github.io/blog/rest-api-development-with-fastapi/) | FastAPI · Pydantic · pytest |
+| [text-classification-bayesian-networks](text-classification-bayesian-networks) | [Text Classification and Bayesian Networks, Made Simple (13 parts)](https://mian-basam.github.io/blog/text-classification-and-bayesian-networks-made-simple/) | scikit-learn · pgmpy · matplotlib |
 
 Each folder has its own README with setup and run instructions.
 
