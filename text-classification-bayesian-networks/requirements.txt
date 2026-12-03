@@ -1,0 +1,5 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+pgmpy>=1.0   # needs Python 3.10+
